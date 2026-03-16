@@ -127,7 +127,7 @@ class DFSVisualizer(QMainWindow):
 
         zrow = QHBoxLayout()
         hint = QLabel(
-            "🔍  Two-finger swipe to pan  •  Ctrl+scroll to zoom  •  Drag to pan")
+            "  Two-finger swipe to pan  •  Ctrl+scroll to zoom  •  Drag to pan")
         hint.setFont(QFont("Consolas", 8))
         hint.setStyleSheet(f"color:{DIM.name()};")
         zrow.addWidget(hint)
